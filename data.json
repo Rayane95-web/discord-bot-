@@ -1,0 +1,31 @@
+{
+    "users": {
+        "1409299407010271416": {
+            "credits": 988648777708,
+            "xp": 80,
+            "level": 1,
+            "last_message": 1765370309.5302422,
+            "inventory": [
+                "Mansion",
+                "Yacht",
+                "Yacht",
+                "Yacht",
+                "Yacht",
+                "Yacht",
+                "Yacht",
+                "Yacht",
+                "VIP Role",
+                "Gold Badge"
+            ],
+            "last_daily": 0
+        },
+        "930882445383958549": {
+            "credits": 10,
+            "xp": 10,
+            "level": 1,
+            "last_message": 1765371144.6352782,
+            "inventory": [],
+            "last_daily": 0
+        }
+    }
+}
